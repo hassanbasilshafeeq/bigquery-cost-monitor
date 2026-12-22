@@ -1,6 +1,6 @@
 # BigQuery cost monitor
 
-SQL and a small Bash runner for answering three questions about a Google Cloud data warehouse:
+SQL queries, and a small Bash script to run them, that answer three questions about a Google Cloud data warehouse:
 
 1. What are we spending, and on which services?
 2. Which queries, users and scheduled jobs are driving it?
@@ -14,6 +14,15 @@ It reads two sources that Google Cloud already provides:
 | [`INFORMATION_SCHEMA.JOBS_BY_PROJECT`](https://docs.cloud.google.com/bigquery/docs/information-schema-jobs) | Who ran what, and how many bytes were billed |
 
 ## Queries
+
+```mermaid
+flowchart LR
+  A[Cloud Billing export] --> B[Monthly cost by service]
+  A --> C[Daily cost spikes]
+  D[BigQuery job history] --> E[Most expensive queries]
+  D --> F[Repeated queries]
+  D --> G[Cost by user]
+```
 
 | File | Question it answers |
 | --- | --- |
