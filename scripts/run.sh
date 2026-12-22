@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Fill in a query template, show how much it will scan, then run it.
+# Runs one of the SQL files, after showing how much data it will scan.
 # Usage: bash scripts/run.sh sql/02_most_expensive_queries.sql [--yes]
 set -euo pipefail
 
