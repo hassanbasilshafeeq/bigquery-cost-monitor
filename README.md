@@ -32,7 +32,7 @@ export PROJECT_ID="my-project"
 export REGION="us"                # region of the BigQuery jobs
 export BILLING_TABLE="my-project.billing.gcp_billing_export_v1_XXXXXX"
 
-./scripts/run.sh sql/02_most_expensive_queries.sql
+bash scripts/run.sh sql/02_most_expensive_queries.sql
 ```
 
 `run.sh` fills in the placeholders and does a dry run first, so you can see how much a query will scan before it runs. Add `--yes` to skip the prompt.
